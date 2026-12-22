@@ -138,7 +138,7 @@
     isi.appendChild(judul('Daftar Tombol', aktif + ' aktif • ' + (draf.tombol.length - aktif) + ' tersembunyi'));
     isi.appendChild(el('button', {
       type: 'button', class: 'btn utama lebar', text: '+ Tambah Tombol', onclick: function () {
-        var b = { id: idBaru(), label: '', url: 'https://', ikon: 'tautan', warna: draf.tema.aksen, bentuk: 'hud', efek: 'glow', urutan: draf.tombol.length + 1, aktif: true };
+        var b = { id: idBaru(), label: '', url: 'https://', ikon: 'tautan', warna: draf.tema.aksen, bentuk: 'kaca', efek: 'glow', urutan: draf.tombol.length + 1, aktif: true };
         draf.tombol.push(b); edit = b.id; gambarIsi();
       }
     }));
@@ -204,7 +204,7 @@
         el('div', { class: 'dua' }, [
           bidang('Ikon', pilihan(b, 'ikon', Object.keys(GL.IKON).filter(function (k) { return k !== 'panah'; }).map(function (k) { return [k, k]; }), segar)),
           bidang('Warna', teks(b, 'warna', { type: 'color' }, segar)),
-          bidang('Bentuk', pilihan(b, 'bentuk', [['hud', 'HUD (sudut potong)'], ['bulat', 'Bulat'], ['kotak', 'Kotak']])),
+          bidang('Bentuk', pilihan(b, 'bentuk', [['kaca', 'Kaca (elegan)'], ['hud', 'HUD (sudut potong)'], ['bulat', 'Bulat'], ['kotak', 'Kotak']])),
           bidang('Efek', pilihan(b, 'efek', [['glow', 'Menyala saat disentuh'], ['denyut', 'Berdenyut'], ['kilau', 'Kilau lewat'], ['diam', 'Tanpa efek']]))
         ]),
         el('button', {
@@ -248,8 +248,8 @@
           bidang('Warna aksen', teks(t, 'aksen', { type: 'color' }, p.segar)),
           bidang('Warna latar', teks(t, 'latar', { type: 'color' }, p.segar))
         ]),
-        bidang('Font', pilihan(t, 'font', [['orbitron', 'Orbitron + Rajdhani'], ['pixel', 'Pixel retro'], ['bersih', 'Rajdhani saja']], p.segar)),
-        bidang('Background gambar / GIF (https:// atau aset/latar.gif)', teks(t, 'bg_url', { placeholder: 'kosongkan untuk warna polos' }, p.segar)),
+        bidang('Font', pilihan(t, 'font', [['elegan', 'Elegan (Instrument Sans)'], ['orbitron', 'Orbitron + Rajdhani'], ['pixel', 'Pixel retro'], ['bersih', 'Rajdhani saja']], p.segar)),
+        bidang('Background gambar / GIF (https:// atau aset/latar.gif)', teks(t, 'bg_url', { placeholder: 'kosongkan untuk gradien bawaan' }, p.segar)),
         bidang('Tingkat gelap background', gelap)
       ]),
       el('details', { class: 'kartu' }, [el('summary', { text: 'Ganti kata sandi' }), el('form', {
