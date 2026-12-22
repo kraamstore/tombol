@@ -1,0 +1,1 @@
+Taruh berkas GIF/PNG di folder ini, lalu di menu admin isi alamatnya: aset/nama-berkas.gif
